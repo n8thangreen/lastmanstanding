@@ -1,0 +1,12 @@
+name: shinyapp
+title: shinyapp
+username: n8thangreen
+account: n8thangreen
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16359328
+bundleId: 11379032
+url: https://n8thangreen.shinyapps.io/shinyapp/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
